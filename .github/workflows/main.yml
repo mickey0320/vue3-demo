@@ -37,7 +37,7 @@ jobs:
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         with:
-          source-directory: "docs/.vuepress/dist"
+          source-directory: "dist"
           target-branch: "gh-pages"
           user-name: "deploy[bot]"
           user-email: "deploy[bot]@noreply.github.com"
