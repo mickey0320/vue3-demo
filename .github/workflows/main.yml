@@ -24,18 +24,18 @@ jobs:
           version: 9
           run_install: false
 
-      - name: Install deps
-        run: pnpm install
+      # - name: Install deps
+      #   run: pnpm install
 
-      - name: Build
-        run: pnpm build
+      # - name: Build
+      #   run: pnpm build
 
-      - name: Push changes
-        uses: ptienchuan/deploy-github-pages-action@master
-        env:
-          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
-        with:
-          source-directory: "docs/.vuepress/dist"
-          target-branch: "gh-pages"
-          user-name: "deploy[bot]"
-          user-email: "deploy[bot]@noreply.github.com"
+      # - name: Push changes
+      #   uses: ptienchuan/deploy-github-pages-action@master
+      #   env:
+      #     GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+      #   with:
+      #     source-directory: "docs/.vuepress/dist"
+      #     target-branch: "gh-pages"
+      #     user-name: "deploy[bot]"
+      #     user-email: "deploy[bot]@noreply.github.com"
