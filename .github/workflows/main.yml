@@ -33,7 +33,7 @@ jobs:
         run: pnpm build
 
       - name: Push changes
-        uses: ptienchuan/deploy-github-pages-action@main
+        uses: ptienchuan/deploy-github-pages-action@master
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         with:
