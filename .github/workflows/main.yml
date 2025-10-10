@@ -17,10 +17,10 @@ jobs:
           version: 9
           run_install: false
 
-      - name: Setup Node 18
+      - name: Setup Node 22.15.0
         uses: actions/setup-node@v4
         with:
-          node-version: 18
+          node-version: 22.15.0
           cache: pnpm
 
       - name: Verify pnpm
@@ -31,12 +31,6 @@ jobs:
 
       - name: Build
         run: pnpm build
-
-      # - name: Install deps
-      #   run: pnpm install
-
-      # - name: Build
-      #   run: pnpm build
 
       # - name: Push changes
       #   uses: ptienchuan/deploy-github-pages-action@master
